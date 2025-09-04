@@ -1,0 +1,7 @@
+---
+- name: Say hi from Jenkins and Ansible
+  hosts: clients
+  become: false
+  tasks:
+    - name: Print hello message
+      shell: echo "hi jenkins ansible"
